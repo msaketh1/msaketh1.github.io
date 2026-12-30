@@ -168,6 +168,14 @@ nav a {
   gap: 0.8rem;
 }
 
+.hero-links {
+  display: flex;
+  flex: 1 0 100%;
+  flex-wrap: wrap;
+  gap: 0 0.8rem;
+  margin-left: -0.35rem;
+}
+
 .button {
   display: inline-flex;
   min-height: 46px;
@@ -698,6 +706,10 @@ nav a {
 
   .button {
     width: 100%;
+  }
+
+  .hero-links {
+    flex-basis: auto;
   }
 
   .hero-actions .text-link {
